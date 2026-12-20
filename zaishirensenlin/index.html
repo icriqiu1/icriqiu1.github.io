@@ -1,0 +1,1159 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>食人森林游戏_生存恐怖玩法解析_联机攻略与版本资讯</title>
+<meta name="description" content="食人森林游戏品牌官网，提供生存恐怖玩法解析、联机模式、版本资讯与实机攻略，帮助玩家快速上手食人森林游戏并了解特色内容。">
+<meta name="keywords" content="食人森林游戏,生存恐怖,联机模式,游戏攻略,版本资讯">
+<meta name="author" content="食人森林游戏">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="食人森林游戏_生存恐怖玩法解析_联机攻略与版本资讯">
+<meta property="og:description" content="食人森林游戏品牌官网，提供生存恐怖玩法解析、联机模式、版本资讯与实机攻略。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#14211c;
+  --ink-2:#22342c;
+  --paper:#f3f7f2;
+  --paper-2:#e7efe7;
+  --line:#c8d6c9;
+  --brand:#2f7d4f;
+  --brand-dark:#1d5334;
+  --brand-light:#7fc79a;
+  --accent:#d9a441;
+  --danger:#b8432f;
+  --muted:#5a6f63;
+  --radius:14px;
+  --shadow:0 10px 28px rgba(20,33,28,.12);
+  --shadow-lg:0 18px 48px rgba(20,33,28,.22);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:clamp(.95rem,1.05vw,1.05rem);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark)}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand-light);color:var(--ink)}
+h1,h2,h3,h4{line-height:1.28;margin:0 0 .6em;letter-spacing:.01em}
+h2{font-size:clamp(1.45rem,2.5vw,2rem)}
+h3{font-size:clamp(1.1rem,1.6vw,1.3rem)}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--max));margin-inline:auto}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-dark);font-weight:700;margin-bottom:.6rem;
+}
+.eyebrow::before{content:"";width:26px;height:2px;background:var(--brand);display:block}
+.section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section--alt{background:linear-gradient(180deg,var(--paper-2),var(--paper))}
+.lead{font-size:1.06rem;color:var(--muted);max-width:62ch}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.72rem 1.35rem;border-radius:999px;border:1px solid transparent;
+  background:var(--brand);color:#fff;font-weight:700;font-size:.95rem;
+  cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease;
+  text-decoration:none;
+}
+.btn:hover{background:var(--brand-dark);color:#fff;transform:translateY(-2px);box-shadow:var(--shadow)}
+.btn:active{transform:translateY(0)}
+.btn--ghost{background:transparent;border-color:var(--brand);color:var(--brand-dark)}
+.btn--ghost:hover{background:var(--brand);color:#fff}
+.btn--light{background:#fff;color:var(--brand-dark)}
+.btn--light:hover{background:var(--accent);color:var(--ink)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(243,247,242,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.6rem;text-decoration:none;color:var(--ink);
+  font-weight:900;font-size:clamp(1.05rem,2vw,1.3rem);letter-spacing:.02em;
+  flex:0 0 auto;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:radial-gradient(circle at 30% 28%,var(--brand-light),var(--brand) 58%,var(--brand-dark));
+  position:relative;box-shadow:inset 0 0 0 2px rgba(255,255,255,.28);
+}
+.logo-mark::before,.logo-mark::after{
+  content:"";position:absolute;width:12px;height:15px;background:var(--ink);
+  border-radius:50% 50% 45% 45%;bottom:9px;
+}
+.logo-mark::before{left:7px;transform:rotate(-8deg)}
+.logo-mark::after{right:7px;transform:rotate(8deg)}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.2rem}
+.nav a{
+  padding:.45rem .75rem;border-radius:9px;text-decoration:none;color:var(--ink-2);
+  font-size:.92rem;font-weight:600;transition:background .18s,color .18s;
+}
+.nav a:hover{background:var(--paper-2);color:var(--brand-dark)}
+.nav a[aria-current="page"]{background:var(--brand);color:#fff}
+.header-actions{display:flex;align-items:center;gap:.5rem;margin-left:.5rem}
+.icon-btn{
+  width:40px;height:40px;border-radius:11px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);display:grid;place-items:center;cursor:pointer;
+  transition:background .18s,border-color .18s,color .18s,transform .18s;font-size:1rem;
+}
+.icon-btn:hover{background:var(--brand);border-color:var(--brand);color:#fff;transform:translateY(-1px)}
+.nav-toggle{display:none}
+@media (max-width:900px){
+  .nav{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:.25rem;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.6rem 1rem 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;font-size:1rem}
+  .nav-toggle{display:grid}
+}
+
+/* hero */
+.hero{
+  position:relative;color:#eef6ef;overflow:hidden;
+  background:
+    linear-gradient(110deg,rgba(11,26,19,.94) 0%,rgba(17,44,29,.86) 46%,rgba(20,60,38,.55) 100%),
+    url("https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(ellipse at 78% 30%,rgba(127,199,154,.22),transparent 62%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
+  gap:clamp(1.5rem,4vw,3rem);align-items:center;
+  padding:clamp(2.8rem,7vw,5.6rem) 0;
+}
+.hero h1{
+  font-size:clamp(2rem,4.6vw,3.35rem);font-weight:900;letter-spacing:.01em;
+  color:#fff;margin-bottom:.7em;
+}
+.hero h1 span{color:var(--brand-light)}
+.hero p{color:#cfe3d4;font-size:1.04rem;max-width:56ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;list-style:none;padding:0}
+.hero-tags li{
+  font-size:.8rem;padding:.32rem .8rem;border-radius:999px;
+  border:1px solid rgba(127,199,154,.5);color:#d7ecdb;background:rgba(127,199,154,.12);
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.7rem}
+.hero-stats{
+  list-style:none;margin:0;padding:0;display:grid;gap:.8rem;
+  background:rgba(9,22,16,.55);border:1px solid rgba(127,199,154,.32);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-stats li{display:flex;justify-content:space-between;gap:1rem;align-items:baseline;border-bottom:1px dashed rgba(127,199,154,.25);padding-bottom:.7rem}
+.hero-stats li:last-child{border:0;padding-bottom:0}
+.hero-stats strong{font-size:1.35rem;color:var(--brand-light);font-variant-numeric:tabular-nums}
+.hero-stats span{font-size:.86rem;color:#bcd6c3}
+@media (max-width:860px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem}
+  .hero-stats{grid-template-columns:repeat(2,minmax(0,1fr));display:grid}
+  .hero-stats li{flex-direction:column;gap:.1rem;align-items:flex-start}
+  .hero-stats li:last-child{border-bottom:0}
+}
+
+/* marquee-badges */
+.strip{background:var(--brand-dark);color:#dcefe1;font-size:.85rem}
+.strip-inner{display:flex;flex-wrap:wrap;gap:.7rem 1.6rem;justify-content:center;padding:.7rem 0;text-align:center}
+.strip-inner b{color:var(--brand-light)}
+
+/* search / filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.search-field{
+  position:relative;flex:1 1 260px;min-width:0;
+}
+.search-field input{
+  width:100%;padding:.78rem 2.6rem .78rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:#fff;font:inherit;color:var(--ink);
+  transition:border-color .18s,box-shadow .18s;
+}
+.search-field input:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,125,79,.14);outline:none}
+.search-field .hint{position:absolute;right:1rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:.85rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font:inherit;font-size:.86rem;
+  cursor:pointer;transition:background .18s,color .18s,border-color .18s,transform .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);transform:translateY(-1px)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.result-count{font-size:.85rem;color:var(--muted);width:100%}
+
+/* grid cards */
+.grid{display:grid;gap:1.1rem}
+.grid--3{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr))}
+.grid--2{grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr))}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--brand-light)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:var(--paper-2)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-badge{
+  position:absolute;top:.7rem;left:.7rem;
+  background:rgba(20,33,28,.82);color:#dff1e3;font-size:.74rem;
+  padding:.24rem .65rem;border-radius:999px;letter-spacing:.04em;
+}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;flex:1}
+.card h3{font-size:1.06rem;margin-bottom:.45rem}
+.card p{color:var(--muted);font-size:.92rem;margin-bottom:.9rem}
+.card-footer{margin-top:auto;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap}
+.meta{font-size:.8rem;color:var(--muted);margin-right:auto}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.32rem .8rem;font:inherit;font-size:.8rem;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:background .18s,color .18s,border-color .18s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark)}
+.act.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.act.on--accent{background:var(--accent);border-color:var(--accent);color:var(--ink)}
+.empty{
+  grid-column:1/-1;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);padding:2.2rem 1rem;background:#fff;
+}
+
+/* features */
+.feature-list{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));list-style:none;padding:0;margin:0}
+.feature-item{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);
+  border-radius:10px;padding:1.05rem 1.1rem;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.feature-item:hover{border-left-color:var(--accent);box-shadow:var(--shadow);transform:translateY(-3px)}
+.feature-item h3{font-size:1rem;margin-bottom:.35rem;display:flex;align-items:center;gap:.5rem}
+.feature-item .num{font-size:.78rem;color:var(--brand);font-weight:800;letter-spacing:.08em}
+.feature-item p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* split section */
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);border:1px solid var(--line)}
+@media (max-width:860px){.split{grid-template-columns:1fr}}
+
+/* steps */
+.steps{counter-reset:s;display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));list-style:none;padding:0;margin:0}
+.steps li{
+  position:relative;background:linear-gradient(180deg,#fff,var(--paper-2));
+  border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.15rem 1.1rem;
+}
+.steps li::before{
+  counter-increment:s;content:"0" counter(s);
+  position:absolute;top:-.85rem;left:1rem;background:var(--brand);color:#fff;
+  font-weight:800;font-size:.8rem;padding:.2rem .55rem;border-radius:8px;letter-spacing:.06em;
+}
+.steps h3{margin-top:.5rem;font-size:1.02rem}
+.steps p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* timeline / news */
+.news-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:1rem 1.1rem;display:grid;grid-template-columns:auto minmax(0,1fr);
+  gap:.9rem 1.1rem;align-items:start;
+  transition:border-color .2s,box-shadow .2s,transform .2s;
+}
+.news-item:hover{border-color:var(--brand-light);box-shadow:var(--shadow);transform:translateY(-3px)}
+.news-date{
+  background:var(--brand-dark);color:#fff;border-radius:10px;
+  text-align:center;padding:.45rem .6rem;line-height:1.15;min-width:64px;
+}
+.news-date b{display:block;font-size:1.15rem}
+.news-date span{font-size:.7rem;color:#bcd6c3}
+.news-item h3{font-size:1.02rem;margin-bottom:.3rem}
+.news-item p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:900px}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1rem;transition:border-color .2s,box-shadow .2s;
+}
+.faq details[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+.faq summary{
+  cursor:pointer;font-weight:700;padding:.9rem 0;list-style:none;
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{
+  content:"+";font-size:1.3rem;color:var(--brand);font-weight:800;line-height:1;
+  transition:transform .2s;
+}
+.faq details[open] summary::after{content:"–";transform:rotate(0)}
+.faq .answer{padding:0 0 1rem;color:var(--muted);font-size:.94rem;border-top:1px dashed var(--line);padding-top:.8rem}
+
+/* quote band */
+.band{
+  background:linear-gradient(120deg,var(--brand-dark),#0f3324 60%,#1e4a30);
+  color:#dcefe1;border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  display:grid;gap:1.2rem;grid-template-columns:minmax(0,1.4fr) auto;align-items:center;
+  box-shadow:var(--shadow-lg);
+}
+.band h2{color:#fff;margin-bottom:.4rem}
+.band p{margin:0;color:#bdd6c3;max-width:60ch}
+@media (max-width:760px){.band{grid-template-columns:1fr;text-align:left}}
+
+/* table */
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+caption{text-align:left;padding:.9rem 1rem;font-weight:700;color:var(--brand-dark);font-size:.95rem}
+th,td{padding:.7rem 1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:var(--paper-2);color:var(--ink);font-size:.86rem;letter-spacing:.03em}
+tbody tr:hover{background:rgba(127,199,154,.12)}
+tbody tr:last-child td{border-bottom:0}
+
+/* footer */
+.site-footer{background:#0d1b14;color:#a9c4b2;padding:clamp(2.2rem,5vw,3.4rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:minmax(0,1.6fr) repeat(3,minmax(0,1fr))}
+@media (max-width:820px){.footer-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.6rem}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.4rem;font-size:.9rem}
+.site-footer a{color:#a9c4b2;text-decoration:none;transition:color .18s}
+.site-footer a:hover{color:var(--brand-light)}
+.footer-brand p{font-size:.9rem;max-width:44ch}
+.footer-bottom{
+  border-top:1px solid rgba(169,196,178,.2);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;
+}
+
+/* widgets */
+.to-top{
+  position:fixed;right:1rem;bottom:1rem;z-index:70;width:46px;height:46px;border-radius:14px;
+  border:1px solid var(--line);background:#fff;color:var(--brand-dark);cursor:pointer;
+  box-shadow:var(--shadow);font-size:1.1rem;display:grid;place-items:center;
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(0)}
+.to-top:hover{background:var(--brand);color:#fff}
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#eaf6ec;padding:.7rem 1.15rem;border-radius:999px;
+  font-size:.9rem;z-index:90;opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;box-shadow:var(--shadow-lg);max-width:90vw;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(9,20,14,.62);backdrop-filter:blur(3px);
+  display:grid;place-items:center;padding:1rem;z-index:100;
+  opacity:0;visibility:hidden;transition:opacity .22s,visibility .22s;
+}
+.modal-backdrop.open{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:16px;max-width:520px;width:100%;
+  padding:1.5rem;box-shadow:var(--shadow-lg);position:relative;
+  transform:translateY(14px) scale(.98);transition:transform .24s;
+  max-height:88vh;overflow:auto;
+}
+.modal-backdrop.open .modal{transform:translateY(0) scale(1)}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.93rem;color:var(--muted)}
+.modal-close{
+  position:absolute;top:.7rem;right:.7rem;width:34px;height:34px;border-radius:10px;
+  border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink-2);
+  display:grid;place-items:center;font-size:1rem;transition:background .18s,color .18s;
+}
+.modal-close:hover{background:var(--danger);color:#fff;border-color:var(--danger)}
+.field{display:grid;gap:.35rem;margin-bottom:.8rem}
+.field label{font-size:.85rem;font-weight:700;color:var(--ink-2)}
+.field input,.field textarea,.field select{
+  font:inherit;padding:.65rem .8rem;border-radius:10px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);width:100%;
+}
+.field textarea{min-height:104px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--brand);box-shadow:0 0 0 4px rgba(47,125,79,.14);outline:none}
+.modal-actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.6rem}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="食人森林游戏 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>食人森林游戏</span>
+    </a>
+    <button class="icon-btn nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="nav" id="primaryNav" aria-label="主导航">
+      <a href="#overview" aria-current="page">游戏总览</a>
+      <a href="#features">特色玩法</a>
+      <a href="#guides">攻略中心</a>
+      <a href="#modes">模式解析</a>
+      <a href="#news">版本资讯</a>
+      <a href="#faq">常见问答</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="openReport" aria-label="提交反馈" title="提交反馈">✎</button>
+      <button class="icon-btn" id="openSubmit" aria-label="投稿入口" title="投稿入口">✉</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="hero" id="overview">
+  <div class="wrap hero-inner">
+    <div>
+      <p class="eyebrow">生存恐怖 · 协作逃生</p>
+      <h1>在<b>食人森林游戏</b>里，<span>每一步都要算清楚代价</span></h1>
+      <p>食人森林游戏把资源焦虑、地形压迫与不可预测的敌对生物放进同一张地图。你需要在有限体力、有限照明与有限耐心之间找出平衡，才能在天亮之前带着同伴走出密林。这里没有无脑冲的路线，只有被反复验证过的节奏。</p>
+      <ul class="hero-tags">
+        <li>第一人称生存恐怖</li>
+        <li>四至六人联机</li>
+        <li>昼夜循环机制</li>
+        <li>动态听觉追踪</li>
+      </ul>
+      <div class="hero-cta">
+        <a class="btn" href="#guides">查看生存攻略</a>
+        <a class="btn btn--ghost" href="#modes">了解联机模式</a>
+      </div>
+    </div>
+    <ul class="hero-stats" aria-label="食人森林游戏核心数据">
+      <li><span>地图可探索区域</span><strong>12 处</strong></li>
+      <li><span>敌对生物种类</span><strong>9 类</strong></li>
+      <li><span>可制作工具</span><strong>38 种</strong></li>
+      <li><span>联机人数上限</span><strong>6 人</strong></li>
+      <li><span>标准撤离时长</span><strong>40 分钟</strong></li>
+    </ul>
+  </div>
+</section>
+
+<div class="strip" aria-hidden="true">
+  <div class="wrap strip-inner">
+    <span><b>版本 2.4</b>「潮湿季」已上线</span>
+    <span><b>新增</b> 夜视滤光片与隐藏地窖</span>
+    <span><b>每周五</b> 社区联机开放房间</span>
+    <span><b>推荐</b> 使用耳机游玩体验最佳</span>
+  </div>
+</div>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <p class="eyebrow">特色玩法</p>
+    <h2>食人森林游戏为什么让人紧张</h2>
+    <p class="lead">紧张感不是靠突然出现的画面制造的,而是靠一套互相牵制的系统:声音会暴露位置,光源会消耗资源,而敌对环境会根据你的行为调整路线。以下几个核心机制,决定了食人森林游戏的每一次对局都不太一样。</p>
+    <ul class="feature-list">
+      <li class="feature-item">
+        <h3><span class="num">01</span>动态听觉追踪</h3>
+        <p>脚步、呼吸与工具敲击都会被环境记录。奔跑在碎石地上会留下持续数秒的声源，蹲行则可大幅压低暴露概率，取舍全凭当时的余裕。</p>
+      </li>
+      <li class="feature-item">
+        <h3><span class="num">02</span>昼夜循环压迫</h3>
+        <p>白天适合侦查与采集，夜间视野迅速收窄。食人森林游戏的难度曲线与时间强绑定，拖到后半夜往往意味着更强的攻击欲望。</p>
+      </li>
+      <li class="feature-item">
+        <h3><span class="num">03</span>工具磨损与合成</h3>
+        <p>火把、绳索与简易陷阱都会磨损。背包空间有限，必须决定带上燃料还是带上救援用的绷带，这正是食人森林游戏最直接的策略博弈。</p>
+      </li>
+      <li class="feature-item">
+        <h3><span class="num">04</span>环境记忆机制</h3>
+        <p>敌对单位会记住你频繁通行的路线与藏身处。连续使用同一撤退口，很快就会失去安全区，逼迫队伍不断改变行动模式。</p>
+      </li>
+      <li class="feature-item">
+        <h3><span class="num">05</span>非对称联机协作</h3>
+        <p>队伍里可以安排侦察、破障与掩护分工。食人森林游戏鼓励用语音交换信息，而不是靠个人推进度。</p>
+      </li>
+      <li class="feature-item">
+        <h3><span class="num">06</span>无提示式引导</h3>
+        <p>地图不会直接给出目标箭头，线索藏在环境细节里。懂得观察的人，往往能在食人森林游戏里先一步找到安全路线。</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="section section--alt" id="guides">
+  <div class="wrap">
+    <p class="eyebrow">攻略中心</p>
+    <h2>按主题检索食人森林游戏攻略</h2>
+    <p class="lead">输入关键词过滤攻略条目，或点击标签快速筛选。以下内容覆盖开局节奏、撤离路线、道具取舍与联机配合等常见问题。</p>
+
+    <div class="toolbar" role="search">
+      <div class="search-field">
+        <label class="visually-hidden" for="guideSearch">搜索食人森林游戏攻略</label>
+        <input id="guideSearch" type="search" placeholder="例如：撤离 / 火把 / 地窖 / 联机" autocomplete="off">
+        <span class="hint" id="searchHint" aria-hidden="true">🔍</span>
+      </div>
+      <div class="chips" id="chipGroup" role="group" aria-label="攻略标签筛选">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="开局" type="button">开局</button>
+        <button class="chip" data-tag="撤离" type="button">撤离</button>
+        <button class="chip" data-tag="道具" type="button">道具</button>
+        <button class="chip" data-tag="联机" type="button">联机</button>
+        <button class="chip" data-tag="地形" type="button">地形</button>
+      </div>
+      <p class="result-count" id="resultCount" aria-live="polite">共 8 条攻略</p>
+    </div>
+
+    <div class="grid grid--3" id="guideGrid">
+      <article class="card" data-tags="开局 地形">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1473448912268-2022ce9509d8?auto=format&fit=crop&w=800&q=65" alt="食人森林游戏开局阶段的林间小径与稀疏光线" loading="lazy" width="800" height="500"></div>
+        <div class="card-body">
+          <span class="card-badge">开局</span>
+          <h3>前五分钟：先定方向再谈采集</h3>
+          <p>落地后不要急着搜刮。先用十秒确认背靠的坡向与水源位置，再决定推进方向。开局阶段最大的损失不是物资，而是迷路。</p>
+          <div class="card-footer">
+            <span class="meta">约 3 分钟阅读</span>
+            <button class="act like" type="button" aria-pressed="false">👍 <span>128</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="道具 撤离">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=65" alt="食人森林游戏夜间照明使用的火把与潮湿林道" loading="lazy" width="800" height="500"></div>
+        <div class="card-body">
+          <span class="card-badge">道具</span>
+          <h3>火把不是越亮越好</h3>
+          <p>高亮度能看清路线，也会让远处单位提前锁定你。建议在开阔地降低亮度，进入岔路口再短暂加大，形成节奏差。</p>
+          <div class="card-footer">
+            <span class="meta">约 4 分钟阅读</span>
+            <button class="act like" type="button" aria-pressed="false">👍 <span>214</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="联机 撤离">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=800&q=65" alt="食人森林游戏联机队伍在密林中的撤离路线" loading="lazy" width="800" height="500"></div>
+        <div class="card-body">
+          <span class="card-badge">联机</span>
+          <h3>六人队伍的分工模板</h3>
+          <p>两人侦察、两人破障、两人压后，是当前版本效率最稳的配置。压后队员必须负责断后照明与路线标记，避免队伍被分段。</p>
+          <div class="card-footer">
+            <span class="meta">约 5 分钟阅读</span>
+            <button class="act like" type="button" aria-pressed="false">👍 <span>176</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="地形 撤离">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1425913397330-cf8af2ff40a1?auto=format&fit=crop&w=800&q=65" alt="食人森林游戏中的沼泽边缘与倒木障碍" loading="lazy" width="800" height="500"></div>
+        <div class="card-body">
+          <span class="card-badge">地形</span>
+          <h3>三重地形：坡地、沼泽与倒木</h3>
+          <p>坡地适合观察但移动缓慢，沼泽会拖慢脚步并放大声响，倒木区则能切断视线。把三者串成一条路线，往往比直线更快。</p>
+          <div class="card-footer">
+            <span class="meta">约 4 分钟阅读</span>
+            <button class="act like" type="button" aria-pressed="false">👍 <span>93</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="道具 开局">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1502472584811-0a2f2feb8968?auto=format&fit=crop&w=800&q=65" alt="食人森林游戏背包内的绳索、绷带与简易工具" loading="lazy" width="800" height="500"></div>
+        <div class="card-body">
+          <span class="card-badge">道具</span>
+          <h3>背包只有八格时怎么配</h3>
+          <p>推荐两格照明、两格医疗、两格工具、两格备用。多余的采集品可以临时放下，但撤离所需的绳索与绷带不要轻易交换。</p>
+          <div class="card-footer">
+            <span class="meta">约 3 分钟阅读</span>
+            <button class="act like" type="button" aria-pressed="false">👍 <span>151</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="联机 开局">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1542273917363-3b1817f69a2d?auto=format&fit=crop&w=800&q=65" alt="食人森林游戏语音沟通与队伍集结场景" loading="lazy" width="800" height="500"></div>
+        <div class="card-body">
+          <span class="card-badge">联机</span>
+          <h3>语音里只说三件事</h3>
+          <p>位置、威胁、需求。其余信息尽量留到安全区再交换。过多的语音会掩盖环境音，这是许多队伍在食人森林游戏里吃亏的原因。</p>
+          <div class="card-footer">
+            <span class="meta">约 4 分钟阅读</span>
+            <button class="act like" type="button" aria-pressed="false">👍 <span>132</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="地形 撤离">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1518495973542-4542c06a5843?auto=format&fit=crop&w=800&q=65" alt="食人森林游戏隐藏地窖入口的树林遮蔽处" loading="lazy" width="800" height="500"></div>
+        <div class="card-body">
+          <span class="card-badge">地形</span>
+          <h3>隐藏地窖的使用时机</h3>
+          <p>地窖能有效切断追踪，但入口狭窄且回声明显。建议只在被持续跟随时使用，并且提前安排一人在外部看守入口。</p>
+          <div class="card-footer">
+            <span class="meta">约 5 分钟阅读</span>
+            <button class="act like" type="button" aria-pressed="false">👍 <span>188</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="开局 道具">
+        <div class="card-media"><img src="https://images.unsplash.com/photo-1502082553048-f009c37129b9?auto=format&fit=crop&w=800&q=65" alt="食人森林游戏黎明时分的安全区与补给点" loading="lazy" width="800" height="500"></div>
+        <div class="card-body">
+          <span class="card-badge">开局</span>
+          <h3>安全区补给的正确顺序</h3>
+          <p>先补医疗再补照明，最后处理工具。医疗决定你能不能在错误路线中活下来，照明决定你会不会一开始就走错路线。</p>
+          <div class="card-footer">
+            <span class="meta">约 3 分钟阅读</span>
+            <button class="act like" type="button" aria-pressed="false">👍 <span>109</span></button>
+            <button class="act fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <p class="empty" id="emptyState" hidden>没有找到匹配的攻略，请换一个关键词或切换标签。</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="modes">
+  <div class="wrap">
+    <p class="eyebrow">模式解析</p>
+    <h2>四种模式，四种压力来源</h2>
+    <div class="split">
+      <div>
+        <p>食人森林游戏目前的四种主要模式，共享同一套环境与敌对环境逻辑，但通过时间限制、资源密度和队伍规模制造不同的紧张感。选择模式前，先判断你的队伍更怕“时间不够”还是“信息不够”。</p>
+        <p>标准撤离强调路线规划，暗夜猎场强调听觉管理，孤狼挑战考验单人节奏，而协作巡航则把重点放在分工与沟通。四种模式都可以在自定义房间中调整难度系数。</p>
+        <ul class="steps">
+          <li>
+            <h3>标准撤离</h3>
+            <p>40 分钟倒计时，资源中等。适合熟悉地图结构与制作流程的玩家，是食人森林游戏最常用的练习模式。</p>
+          </li>
+          <li>
+            <h3>暗夜猎场</h3>
+            <p>夜晚占比提升，照明资源减半。推荐三人以内队伍，重点训练压低声响与路线记忆。</p>
+          </li>
+          <li>
+            <h3>孤狼挑战</h3>
+            <p>单人进入，背包扩大至十格。没有队友分担，所有决策都必须自己承担，节奏感最强。</p>
+          </li>
+          <li>
+            <h3>协作巡航</h3>
+            <p>六人开放房间，目标改为护送物资。适合社区活动与新手带练，沟通成本显著提高。</p>
+          </li>
+        </ul>
+      </div>
+      <figure style="margin:0">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70" alt="食人森林游戏模式选择界面对应的密林实景" loading="lazy" width="900" height="600">
+      </figure>
+    </div>
+
+    <div class="table-wrap" style="margin-top:2rem">
+      <table>
+        <caption>食人森林游戏四种模式对照</caption>
+        <thead>
+          <tr><th scope="col">模式</th><th scope="col">建议人数</th><th scope="col">时间压力</th><th scope="col">资源密度</th><th scope="col">核心考验</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>标准撤离</td><td>2–6 人</td><td>中等</td><td>中等</td><td>路线规划</td></tr>
+          <tr><td>暗夜猎场</td><td>1–3 人</td><td>高</td><td>偏低</td><td>听觉管理</td></tr>
+          <tr><td>孤狼挑战</td><td>1 人</td><td>中等</td><td>偏中</td><td>单人节奏</td></tr>
+          <tr><td>协作巡航</td><td>4–6 人</td><td>低</td><td>高</td><td>沟通与分工</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section section--alt" id="advanced">
+  <div class="wrap">
+    <p class="eyebrow">进阶理解</p>
+    <h2>敌对单位的行为逻辑</h2>
+    <p class="lead">理解食人森林游戏里敌对单位如何工作，比记住具体路径更有用。它们的行为大致由三个变量共同决定：距离、声响与视线连续性。</p>
+    <div class="grid grid--2">
+      <article class="card">
+        <div class="card-body">
+          <h3>视线连续性比距离更重要</h3>
+          <p>一旦视线被打断超过两秒，追踪状态会明显回落。倒木、粗树干与地形起伏都是有效的视线切断点。熟练玩家会故意在转角处停顿，制造“视线归零”的瞬间，再改变走向。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>声响是持续累加的量</h3>
+          <p>连续的脚步声会在环境里叠加，而不是立刻重置。这也是为什么在碎石区短距离移动也可能被提前发现。降低频率、避免连续急停，是更有效的控制方式。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>光照会改变决策权重</h3>
+          <p>强光会提高发现概率，但也会让步态更稳定。某些紧张路段，短促的高亮度反而比长时间低亮度更安全，因为你能更快通过暴露区。</p>
+        </div>
+      </article>
+      <article class="card">
+        <div class="card-body">
+          <h3>记忆机制与路线新鲜度</h3>
+          <p>同一撤退口被反复使用后，通行收益会下降。队伍里最好安排专人记录路线变更，把“上一次怎么走”当作下一次的参考而不是模板。</p>
+        </div>
+      </article>
+    </div>
+    <div class="band" style="margin-top:2.2rem">
+      <div>
+        <h2>把每局当作一次小规模实验</h2>
+        <p>不要追求一局就完美通关。食人森林游戏的乐趣来自可复现的判断：同一个岔路口，换一种节奏，结果往往完全不同。</p>
+      </div>
+      <button class="btn btn--light" id="copyLink" type="button">复制本页链接</button>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="news">
+  <div class="wrap">
+    <p class="eyebrow">版本资讯</p>
+    <h2>近期更新与社区动态</h2>
+    <p class="lead">以下条目汇总了食人森林游戏近期的版本调整、活动安排与玩法讨论，帮助你在进入下一局之前掌握变化。</p>
+    <ol class="news-list">
+      <li class="news-item">
+        <div class="news-date"><b>28</b><span>11月</span></div>
+        <div>
+          <h3>2.4「潮湿季」版本上线</h3>
+          <p>新增可制作的夜视滤光片与两处隐藏地窖，同时调整了降雨天气下的脚步声传播范围。开发组表示，潮湿季的核心思路是让“看清”比“跑快”更有价值。</p>
+        </div>
+      </li>
+      <li class="news-item">
+        <div class="news-date"><b>21</b><span>11月</span></div>
+        <div>
+          <h3>每周五社区开放房间恢复</h3>
+          <p>社区联机活动恢复常态，周五晚间提供六人协作巡航房间。新手可以在活动时段找到带练队伍，逐步熟悉食人森林游戏的基础节奏。</p>
+        </div>
+      </li>
+      <li class="news-item">
+        <div class="news-date"><b>12</b><span>11月</span></div>
+        <div>
+          <h3>工具磨损系统平衡性说明</h3>
+          <p>绳索与简易陷阱的耐久下降速度略有放缓，同时降低了火把在强风环境中的消耗。整体节奏向“更敢走远一点”的方向调整。</p>
+        </div>
+      </li>
+      <li class="news-item">
+        <div class="news-date"><b>05</b><span>11月</span></div>
+        <div>
+          <h3>玩家路线分享计划开启</h3>
+          <p>官方社区上线了路线记录分享板块，玩家可以提交自己验证过的撤离路线与应对思路，帮助更多人体会食人森林游戏里“慢下来才能走出去”的体验。</p>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section--alt" id="faq">
+  <div class="wrap">
+    <p class="eyebrow">常见问答</p>
+    <h2>新玩家最常问的六个问题</h2>
+    <div class="faq">
+      <details open>
+        <summary>食人森林游戏适合单人玩吗？</summary>
+        <div class="answer">可以。孤狼挑战模式专门为单人设计，背包空间更大，但所有决策都需要自己完成。建议先在标准撤离模式中熟悉地图结构，再尝试单人进入。</div>
+      </details>
+      <details>
+        <summary>第一局总是迷路，有什么办法？</summary>
+        <div class="answer">先记住三类地标：水源、坡地与倒木区。它们是稳定的方向参照。开局不要急着采集，用十秒确认自己的坡向，再决定路线，通常能显著减少迷路次数。</div>
+      </details>
+      <details>
+        <summary>什么时候应该放弃采集直接撤离？</summary>
+        <div class="answer">当照明或医疗资源低于两格、并且你无法确定前方地形时，撤离比继续探索更划算。食人森林游戏的失败往往来自贪多，而不是走得太早。</div>
+      </details>
+      <details>
+        <summary>联机队伍里最重要的是什么？</summary>
+        <div class="answer">是稳定的分工与克制的语音沟通。侦察、破障、压后三个位置固定下来之后，队伍整体效率会明显提升，也更容易在紧张路段保持判断力。</div>
+      </details>
+      <details>
+        <summary>地窖能一直躲吗？</summary>
+        <div class="answer">不能。地窖适合切断追踪，但并非长期安全区。入口狭窄、回声明显，长时间停留会让局势恶化。建议只在被持续跟随时使用，并安排外部看守。</div>
+      </details>
+      <details>
+        <summary>如何判断敌对单位是否已经放弃追踪？</summary>
+        <div class="answer">观察环境音与视线变化。当脚步声频率下降、环境音重新清晰，通常意味着追踪状态已经回落。此时不要立刻原路返回，先小幅改变方向再确认。</div>
+      </details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>食人森林游戏</h3>
+        <p>一个围绕生存恐怖与协作逃生展开的品牌站点，持续整理玩法解析、联机经验与版本资讯，帮助每一位玩家在密林里找到自己的节奏。</p>
+      </div>
+      <div>
+        <h3>站点导航</h3>
+        <ul>
+          <li><a href="#overview">游戏总览</a></li>
+          <li><a href="#features">特色玩法</a></li>
+          <li><a href="#guides">攻略中心</a></li>
+          <li><a href="#modes">模式解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>玩法主题</h3>
+        <ul>
+          <li><a href="#guides">开局节奏技巧</a></li>
+          <li><a href="#guides">撤离路线判断</a></li>
+          <li><a href="#advanced">敌对单位行为</a></li>
+          <li><a href="#faq">新手常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>互动入口</h3>
+        <ul>
+          <li><button class="act" id="footerSubmit" type="button">投稿分享经验</button></li>
+          <li><button class="act" id="footerReport" type="button">内容问题反馈</button></li>
+          <li><button class="act" id="footerTop" type="button">返回页面顶部</button></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 食人森林游戏 · 品牌官方网站</span>
+      <span>内容更新于 2026 年 12 月 3 日</span>
+      <span>本站内容用于玩法说明与经验交流</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部" title="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="submitModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+    <button class="modal-close" type="button" data-close aria-label="关闭投稿窗口">✕</button>
+    <h3 id="submitTitle">投稿：分享你的食人森林游戏经验</h3>
+    <p>填写后可直接预览提交反馈，我们会参考你的路线与思路整理进攻略中心。</p>
+    <form id="submitForm" novalidate>
+      <div class="field">
+        <label for="subName">署名或昵称</label>
+        <input id="subName" name="name" type="text" placeholder="例如：夜里蹲行的老周" required>
+      </div>
+      <div class="field">
+        <label for="subType">经验类型</label>
+        <select id="subType" name="type">
+          <option>开局节奏</option>
+          <option>撤离路线</option>
+          <option>道具取舍</option>
+          <option>联机配合</option>
+          <option>地形观察</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="subText">内容描述</label>
+        <textarea id="subText" name="text" placeholder="写下你的核心思路与验证过的关键节点" required></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn" type="submit">提交投稿</button>
+        <button class="btn btn--ghost" type="button" data-close>继续浏览</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="reportModal" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+    <button class="modal-close" type="button" data-close aria-label="关闭反馈窗口">✕</button>
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>如果发现描述错误、链接失效或体验问题，请告诉我们，我们会尽快核对修订。</p>
+    <form id="reportForm" novalidate>
+      <div class="field">
+        <label for="reportType">反馈类型</label>
+        <select id="reportType" name="type">
+          <option>攻略内容有误</option>
+          <option>页面显示异常</option>
+          <option>建议新增内容</option>
+          <option>其他问题</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="reportText">具体说明</label>
+        <textarea id="reportText" name="text" placeholder="请描述你遇到的情况或建议" required></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn" type="submit">发送反馈</button>
+        <button class="btn btn--ghost" type="button" data-close>取消</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"食人森林游戏",
+  "alternateName":"食人森林游戏官方网站",
+  "url":"https://shiren-senlin.example.com/",
+  "description":"食人森林游戏品牌官网，提供生存恐怖玩法解析、联机模式、版本资讯与实机攻略。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"食人森林游戏",
+    "logo":"https://shiren-senlin.example.com/logo.png"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://shiren-senlin.example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"食人森林游戏适合单人玩吗？","acceptedAnswer":{"@type":"Answer","text":"可以。孤狼挑战模式专门为单人设计，背包空间更大，但所有决策都需要自己完成。"}},
+    {"@type":"Question","name":"第一局总是迷路，有什么办法？","acceptedAnswer":{"@type":"Answer","text":"先记住三类地标：水源、坡地与倒木区。开局用十秒确认坡向，再决定路线。"}},
+    {"@type":"Question","name":"什么时候应该放弃采集直接撤离？","acceptedAnswer":{"@type":"Answer","text":"当照明或医疗资源低于两格且无法确定前方地形时，撤离比继续探索更划算。"}},
+    {"@type":"Question","name":"联机队伍里最重要的是什么？","acceptedAnswer":{"@type":"Answer","text":"稳定的分工与克制的语音沟通，侦察、破障、压后三个位置固定下来效率更高。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('primaryNav');
+  function closeNav(){
+    nav.classList.remove('open');
+    navToggle.setAttribute('aria-expanded','false');
+  }
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A') closeNav();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') closeNav();
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2400);
+  }
+
+  /* ---------- 攻略搜索与标签筛选 ---------- */
+  var grid = document.getElementById('guideGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var emptyState = document.getElementById('emptyState');
+  var resultCount = document.getElementById('resultCount');
+  var searchInput = document.getElementById('guideSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chipGroup .chip'));
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '').toLowerCase();
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeTag === 'all') || tags.indexOf(activeTag) !== -1;
+      var kwOk = !kw || text.indexOf(kw) !== -1 || tags.indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.hidden = visible !== 0;
+    resultCount.textContent = '共 ' + visible + ' 条攻略' + (kw ? '，关键词「' + searchInput.value.trim() + '」' : '');
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); c.setAttribute('aria-pressed','false'); });
+      chip.classList.add('active');
+      chip.setAttribute('aria-pressed','true');
+      activeTag = chip.getAttribute('data-tag');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- 点赞 / 收藏 ---------- */
+  cards.forEach(function(card){
+    var likeBtn = card.querySelector('.like');
+    var favBtn = card.querySelector('.fav');
+    if(likeBtn){
+      var base = parseInt(likeBtn.querySelector('span').textContent, 10);
+      likeBtn.addEventListener('click', function(){
+        var on = likeBtn.classList.toggle('on');
+        likeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        likeBtn.querySelector('span').textContent = on ? base + 1 : base;
+        toast(on ? '已点赞这条攻略' : '已取消点赞');
+      });
+    }
+    if(favBtn){
+      favBtn.addEventListener('click', function(){
+        var on = favBtn.classList.toggle('on');
+        favBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+        favBtn.classList.toggle('on--accent', on);
+        favBtn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+        toast(on ? '已加入收藏，稍后可在我的列表查看' : '已取消收藏');
+      });
+    }
+  });
+
+  /* ---------- 复制链接 ---------- */
+  var copyBtn = document.getElementById('copyLink');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.textContent = '已复制 ✓';
+      toast('页面链接已复制到剪贴板');
+      setTimeout(function(){ copyBtn.textContent = '复制本页链接'; }, 1800);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallback(); });
+    } else {
+      fallback();
+    }
+    function fallback(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); done(); } catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+
+  function openModal(el){
+    el.classList.add('open');
+    el.setAttribute('aria-hidden','false');
+    document.body.style.overflow = 'hidden';
+    var focusable = el.querySelector('input, textarea, select, button');
+    if(focusable) setTimeout(function(){ focusable.focus(); }, 120);
+  }
+  function closeModal(el){
+    el.classList.remove('open');
+    el.setAttribute('aria-hidden','true');
+    document.body.style.overflow = '';
+  }
+  function bindOpen(btnIds, modal){
+    btnIds.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el) el.addEventListener('click', function(){ openModal(modal); });
+    });
+  }
+  bindOpen(['openSubmit','footerSubmit'], submitModal);
+  bindOpen(['openReport','footerReport'], reportModal);
+
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var m = btn.closest('.modal-backdrop');
+      if(m) closeModal(m);
+    });
+  });
+  [submitModal, reportModal].forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) closeModal(m);
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      if(submitModal.classList.contains('open')) closeModal(submitModal);
+      if(reportModal.classList.contains('open')) closeModal(reportModal);
+    }
+  });
+
+  /* ---------- 表单反馈 ---------- */
+  var submitForm = document.getElementById('submitForm');
+  submitForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('subName').value.trim();
+    var text = document.getElementById('subText').value.trim();
+    if(!name || !text){
+      toast('请填写署名与内容描述');
+      return;
+    }
+    closeModal(submitModal);
+    submitForm.reset();
+    toast('投稿已收到，感谢分享你的食人森林游戏经验');
+  });
+
+  var reportForm = document.getElementById('reportForm');
+  reportForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var text = document.getElementById('reportText').value.trim();
+    if(!text){
+      toast('请填写具体说明');
+      return;
+    }
+    closeModal(reportModal);
+    reportForm.reset();
+    toast('反馈已提交，我们会在核对后更新内容');
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  var footerTop = document.getElementById('footerTop');
+  function scrollToTop(){ window.scrollTo({ top: 0, behavior: 'smooth' }); }
+  toTop.addEventListener('click', scrollToTop);
+  if(footerTop) footerTop.addEventListener('click', scrollToTop);
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  }, { passive: true });
+
+  /* ---------- 导航当前项高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(nav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){
+    var id = a.getAttribute('href').slice(1);
+    return document.getElementById(id);
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.setAttribute('aria-current', a.getAttribute('href') === '#' + entry.target.id ? 'page' : 'false');
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px', threshold: 0 });
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---------- 初始状态 ---------- */
+  applyFilter();
+  document.querySelectorAll('.chip').forEach(function(c){
+    c.setAttribute('aria-pressed', c.classList.contains('active') ? 'true' : 'false');
+  });
+})();
+</script>
+</body>
+</html>
